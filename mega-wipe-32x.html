@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#101a18">
+  <meta name="description" content="Choose your edition of Mega Wipe 32X — SVP Edition: Blast Processing, Recalbox or original Sega hardware.">
+  <title>Mega Wipe 32X — SVP Edition | Retro Lab Conversion</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="mega-wipe.css?v=20261204-launch1">
+  <script type="module" src="mega-wipe.js?v=20261204-launch1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#downloads">Skip to downloads</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="Retro Lab Conversion home">
+        <img src="assets/logo.png" alt="" width="52" height="52">
+        <span>RETRO LAB<span class="brand-second">CONVERSION</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="./#projects">All projects</a>
+        <a class="youtube-link" href="https://www.youtube.com/@RetroLabConversion" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch on YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" aria-labelledby="game-title">
+      <div class="hero-copy">
+        <p class="eyebrow">FROM THE WORKBENCH</p>
+        <p class="platform">SEGA MEGA DRIVE / GENESIS <span>RACING</span></p>
+        <h1 id="game-title">Mega Wipe 32X <span>— SVP Edition</span></h1>
+        <p class="hero-intro">One race. Three ways to play.</p>
+        <p class="hero-description">The Retro Lab Conversion team brings you a unique technical demo combining the best of Sega’s Mega Drive-era technology: Mega Drive, Mega-CD, 32X and SVP, united in one game. Ultimate Blast Processing.</p>
+        <a class="button button-primary" href="#downloads">Choose your version</a>
+      </div>
+      <figure class="game-visual">
+        <img src="mega-wipe-32x-svp.png" alt="Mega Wipe 32X gameplay: three anti-gravity ships line up on a neon city circuit, with a mini-map in the top-right corner." width="903" height="676" fetchpriority="high">
+        <figcaption>Mega Wipe 32X — SVP Edition <span>In-game screenshot</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="downloads-section container" id="downloads" aria-labelledby="downloads-title">
+      <div class="edition-guide" aria-labelledby="guide-title">
+        <div class="guide-heading"><p class="eyebrow">BEFORE YOU PLAY</p><h2 id="guide-title">Why three versions?</h2></div>
+        <div class="guide-intro">
+          <p>On a real console, the 32X does not pass through the signal the SVP chip needs to respond. As a result, the SVP and 32X cannot work together without specific modifications.</p>
+          <p>Bringing the Mega Drive, Mega-CD, 32X and SVP together requires either a specially modified and mapped EverDrive PRO or a modified emulator. The <strong>Blast Processing version</strong> uses the modified-emulator approach.</p>
+        </div>
+        <div class="explanation-grid">
+          <section class="explanation" aria-labelledby="without-svp"><h3 id="without-svp">What about the versions without SVP?</h3><p>The <strong>Recalbox and Console versions</strong> do not use the SVP chip, which cannot work alongside the 32X without specific modifications. When the Mega-CD is present, the SVP’s tasks are distributed across the three systems — <strong>Mega Drive, Mega-CD and 32X</strong> — with a limited performance impact that is barely noticeable to the player.</p></section>
+          <section class="explanation" aria-labelledby="why-console"><h3 id="why-console">Why a Console version?</h3><p>To play on real hardware: a Mega Drive with its 32X and Mega-CD. This version has been optimized to keep the game running smoothly on an original console.</p><p><strong>The Mega-CD is required. No disc is needed.</strong> Keep it connected to the Mega Drive and powered on. Without it, the game will not start.</p></section>
+          <section class="explanation recalbox-explanation" aria-labelledby="why-recalbox">
+            <h3 id="why-recalbox">Recalbox &amp; other compatible emulators</h3>
+            <p>For Recalbox and other frontends using a compatible emulator with Mega Drive + Mega-CD + 32X support. The SVP is not used in this version.</p>
+            <p><strong>Recommended setup: Mega-CD.</strong> Use the “Mega-CD” system for the full experience. This setup is strongly recommended for the best framerate and smoothest gameplay.</p>
+            <p>On Recalbox, copy the three game files (<strong>.cue, .32x and .iso</strong>) from <strong>roms/segacd</strong> to your Recalbox <strong>share/roms/segacd/</strong> folder, keeping their names unchanged, then launch the <strong>.cue</strong> entry. For other frontends, folder names and launch settings may differ. See LISEZMOI.txt inside the ZIP for setup requirements.</p>
+            <aside class="rgb-note" aria-label="RGB compatibility"><h4>Using RGB Dual or RGB JAMMA?</h4><p>See <strong>LISEZMOI.txt</strong> (in English) inside the ZIP for compatibility instructions.</p></aside>
+          </section>
+          <section class="explanation console-setup" aria-labelledby="console-setup-title">
+            <h3 id="console-setup-title">How to play on a real console</h3>
+            <ol>
+              <li>Copy <strong>Mega Wipe 32X.32x</strong> to the SD card of a 32X-compatible flash cartridge. The game has been tested on a Mega EverDrive PRO.</li>
+              <li>With the power off, connect the Mega-CD to the Mega Drive, insert the 32X into the cartridge slot, and insert the flash cartridge into the 32X. Connect your display to the 32X video output. <strong>Keep the Mega-CD connected; no disc is needed.</strong></li>
+              <li>Power on the setup and select <strong>Mega Wipe 32X</strong> from the flash cartridge menu. A brief extra black screen at startup is normal while the Mega-CD prepares its sounds.</li>
+            </ol>
+            <p><strong>If you see “MEGA-CD REQUIRED”:</strong> the game cannot start. The screen shows the Mega Drive connecting to the Mega-CD. Switch off the console, connect the Mega-CD, then switch the setup back on.</p>
+            <p>If the Mega-CD is already connected, the small code at the bottom of the screen (<strong>M0–M5</strong>) identifies the stage at which it failed to respond. Keep this code when reporting the issue.</p>
+            <p>This requirement applies to the <strong>Console version only</strong>. The Recalbox and Blast Processing versions do not have this blocking screen.</p>
+          </section>
+        </div>
+      </div>
+
+
+      <div class="section-heading">
+        <div><p class="eyebrow">GET THE GAME</p><h2 id="downloads-title">Choose your version.</h2></div>
+        <p>Same game. A build for your setup.</p>
+      </div>
+      <div class="download-grid">
+        <article class="download-card ultimate">
+          <div class="edition-top"><span class="edition-label">BLAST PROCESSING</span><span class="edition-tag">VERSION</span></div>
+          <h3>Ultimate Blast Processing</h3>
+          <p class="edition-description">Mega Drive, Mega-CD, 32X and SVP together, through a modified emulator.</p>
+          <dl class="edition-specs"><div><dt>PLATFORM</dt><dd>Windows 10 / 11 · 64-bit</dd></div><div><dt>SETUP</dt><dd>Game and emulator in one application</dd></div></dl>
+          <a class="button button-primary download-button" href="https://github.com/retrolabconversion/rlc-releases/releases/download/mega-wipe-32x-v1/Mega_Wipe_32X_SVP_Edition_Blast_Processing.zip" data-asset="Mega_Wipe_32X_SVP_Edition_Blast_Processing.zip">Download Blast Processing</a>
+          <p class="file-meta">ZIP · 4.2 MB <span>— downloads</span></p>
+        </article>
+        <article class="download-card">
+          <div class="edition-top"><span class="edition-label">RECALBOX / EMULATORS</span><span class="edition-tag">MEGA-CD</span></div>
+          <h3>Ready for your Recalbox or other emulators.</h3>
+          <p class="edition-description">For Recalbox and other compatible emulators / frontends. Enjoy the full Mega Drive + Mega-CD + 32X experience. Setup requirements and RGB Dual / RGB JAMMA instructions are included in LISEZMOI.txt inside the ZIP. The SVP is not used.</p>
+          <dl class="edition-specs"><div><dt>PLATFORM</dt><dd>Recalbox / compatible emulators</dd></div><div><dt>RECOMMENDED SYSTEM</dt><dd>Mega-CD</dd></div><div><dt>MEGA-CD</dt><dd>Mega-CD version strongly recommended for the best framerate</dd></div></dl>
+          <a class="button button-secondary download-button" href="https://github.com/retrolabconversion/rlc-releases/releases/download/mega-wipe-32x-v1/Mega_Wipe_32X_SVP_Edition_Recalbox.zip" data-asset="Mega_Wipe_32X_SVP_Edition_Recalbox.zip">Download Recalbox / Emulators</a>
+          <p class="file-meta">ZIP · 2.4 MB <span>— downloads</span></p>
+        </article>
+        <article class="download-card">
+          <div class="edition-top"><span class="edition-label">CONSOLE</span><span class="edition-tag">REAL HARDWARE</span></div>
+          <h3>Back to the real thing.</h3>
+          <p class="edition-description">For an original Mega Drive with its 32X and Mega-CD. The Mega-CD is required: the game will not start without it. No disc is needed. The SVP is not used.</p>
+          <dl class="edition-specs"><div><dt>HARDWARE</dt><dd>Mega Drive / Genesis + 32X + Mega-CD</dd></div><div><dt>MEGA-CD</dt><dd>Required · No disc needed</dd></div></dl>
+          <a class="button button-secondary download-button" href="https://github.com/retrolabconversion/rlc-releases/releases/download/mega-wipe-32x-v1/Mega_Wipe_32X_SVP_Edition_Console.zip" data-asset="Mega_Wipe_32X_SVP_Edition_Console.zip">Download Console</a>
+          <p class="file-meta">ZIP · 2.4 MB <span>— downloads</span></p>
+        </article>
+      </div>
+      <p class="download-note">Each ZIP includes its own setup instructions. Download counts come from GitHub and include previous builds.</p>
+
+    </section>
+    <section class="channel-section container" aria-labelledby="channel-title"><div><p class="eyebrow">MORE FROM THE WORKBENCH</p><h2 id="channel-title">See the experiments in motion.</h2><p>Gameplay, conversions and the next “what if”. All on the channel.</p></div><a class="button button-secondary" href="https://www.youtube.com/watch?v=FsBttHBCW-I" target="_blank" rel="noopener noreferrer">Watch Mega Wipe 32X on YouTube</a></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><div class="footer-brand"><img src="assets/logo.png" alt="" width="38" height="38"><span>Retro Lab Conversion<small>What if it got ported?</small></span></div><p>© 2026 RLC · Mega Wipe 32X — SVP Edition</p></div></footer>
+</body>
+</html>

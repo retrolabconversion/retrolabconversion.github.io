@@ -1,5 +1,20 @@
 [
   {
+    "id": "mega-wipe-32x",
+    "name": "Mega Wipe 32X — SVP Edition",
+    "subtitle": "Ultimate Blast Processing",
+    "platform": "Mega Drive",
+    "kind": "RACING",
+    "origin": "Original homebrew",
+    "description": "The Retro Lab Conversion team brings you a unique technical demo combining the best of Sega’s Mega Drive-era technology: Mega Drive, Mega-CD, 32X and SVP, united in one game. Ultimate Blast Processing. Console version: Mega-CD required. No disc needed.",
+    "image": "mega-wipe-32x-svp.png",
+    "search": "Mega Wipe 32X SVP Ultimate Blast Processing",
+    "video": "https://www.youtube.com/watch?v=FsBttHBCW-I",
+    "downloadsEnabled": true,
+    "countDownloadHistory": true,
+    "page": "mega-wipe-32x.html"
+  },
+  {
     "id": "super-virtua-racing",
     "countDownloadHistory": true,
     "name": "Super Virtua Racing",
@@ -17,8 +32,18 @@
     "id": "star-fox",
     "countDownloadHistory": true,
     "versions": [
-      {"label": "V2", "build": "0.49j", "date": "2026-11-25", "note": "Framerate optimization."},
-      {"label": "V1", "build": "0.49g", "date": "2026-11-22", "note": "First ROM release."}
+      {
+        "label": "V2",
+        "build": "0.49j",
+        "date": "2026-11-25",
+        "note": "Framerate optimization."
+      },
+      {
+        "label": "V1",
+        "build": "0.49g",
+        "date": "2026-11-22",
+        "note": "First ROM release."
+      }
     ],
     "name": "AstraWing",
     "subtitle": "A new flight path for 3D",
@@ -55,7 +80,8 @@
     "image": "assets/robo-army.png",
     "search": "Robo Army",
     "video": "https://www.youtube.com/watch?v=Ias-b0j62Sc",
-    "downloadsEnabled": false
+    "downloadsEnabled": true,
+    "countDownloadHistory": true
   },
   {
     "id": "garou",
