@@ -15,6 +15,21 @@
     "page": "mega-wipe-32x.html"
   },
   {
+    "id": "fx-fighters",
+    "name": "FX Fighters",
+    "subtitle": "Powered by Super FX 2",
+    "platform": "Super Nintendo",
+    "platformLabel": "Super Nintendo · FX2",
+    "kind": "FIGHTING",
+    "origin": "Original homebrew",
+    "description": "Our first real-time 3D fighting game for Super Nintendo, running at 30 FPS.",
+    "image": "fx-fighters.jpg",
+    "imageAlt": "FX Fighters — cyan and orange wireframe fighters",
+    "search": "FX Fighters Super Nintendo SNES Super FX 2 Fighting 3D",
+    "video": null,
+    "downloadsEnabled": false
+  },
+  {
     "id": "super-virtua-racing",
     "countDownloadHistory": true,
     "name": "Super Virtua Racing",
